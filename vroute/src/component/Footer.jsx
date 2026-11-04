@@ -87,7 +87,7 @@ export default function Footer() {
 
           <div  dir="ltr" className="contactItem">
             <BsFillTelephoneFill className="icon" style={{ fontSize: 20 }} />
-            <p>+20 111 3203444</p>
+            <p>+201156102544</p>
           </div>
         </div>
 

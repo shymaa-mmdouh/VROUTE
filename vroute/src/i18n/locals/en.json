@@ -158,8 +158,18 @@
   "text" : "Your journey starts with a simple quote. Let's get started!"
  
  },
- "rightsText" : "VROUTE @ 2023. All rights reserved."
+ "rightsText" : "VROUTE @ 2023. All rights reserved.",
 
+ "name" : "Full Name",
+"phone" : "Enter Your Phone",
+"selectService" : "Select Service Type",
+"smallShipp" :"Small Shipments",
+"largShipp" : "Large Shipments",
+"truckDry" : "Full Truckload (Dry)",
+"truckRefrigerated" : "⁠Full Truckload (Refrigerated)",
+"details" :"Shipment Details",
+"submit": "Submit",
+"sending": "Sending..."
    
   
  

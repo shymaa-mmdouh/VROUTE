@@ -155,3 +155,14 @@
     min-height: 300px;
   }
 }
+/* Arabic Layout */
+html[lang="ar"] .aDemo .get-demo-form {
+  flex-direction: row-reverse;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  html[lang="ar"] .aDemo .get-demo-form {
+    flex-direction: column;
+  }
+}

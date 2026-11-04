@@ -77,7 +77,7 @@ export default function Quotation() {
           <div className="form">
             <form onSubmit={handelSubmit} >
              <div className="top-part">
-               <input type="text" name="name" placeholder="Full Name" className="form-input"
+               <input type="text" name="name" placeholder={t("name")} className="form-input"
                 value={form.name} onChange={handelChange} required />
 
               <input type="email" name="email" placeholder="ex@mail.co" className="form-input"
@@ -85,7 +85,7 @@ export default function Quotation() {
               />
 
 
-              <input type="text" name="phone" placeholder="Enter Your Phone" className="form-input"
+              <input type="text" name="phone" placeholder={t("phone")} className="form-input"
                 value={form.phone} onChange={handelChange} required />
 
 
@@ -96,17 +96,17 @@ export default function Quotation() {
 
                 className="form-input"
               >
-                <option value="" className="select-item">Select Service Type</option>
-                <option value="small">Small Shipments</option>
-                <option value="large">⁠Large Shipments</option>
-                <option value="freight">⁠Full Truckload (Dry) </option>
-                <option value="refrigerated">⁠Full Truckload (Refrigerated)</option>
+                <option value="" className="select-item">{t("selectService")}</option>
+                <option value="small">{t("smallShipp")}</option>
+                <option value="large">{t("largShipp")}</option>
+                <option value="freight">{t("truckDry")}</option>
+                <option value="refrigerated">{t("truckRefrigerated")}</option>
               </select>
 
               <textarea
                 rows="4"
                 name="details"
-                placeholder="Shipment Details"
+                placeholder={t("details")}
                 className=" form-input"
                 onChange={handelChange}
                 required
@@ -116,7 +116,7 @@ export default function Quotation() {
              </div>
 
               <button type="submit" disabled={loading} className="submit-btn">
-                {loading ? "Sending..." : "Submit"}
+                {loading ? t("sending") : t("submit")}
               </button>
 
 

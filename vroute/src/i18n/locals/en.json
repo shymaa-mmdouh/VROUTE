@@ -1,0 +1,168 @@
+{
+  "navbar" : {
+    "home": "HOME",
+    "about": "ABOUT US",
+    "ourFleet": "OUR FLEET",
+    "quotation": "QUOTATION",
+    "language": "Language",
+    "english": "ENGLISH",
+    "arabic": "ARABIC"
+  },
+ "heroSection" : {
+
+  "heroTitle": "YOUR PREMIER  PATH FOR LOGISTICS",
+  "heroSubtitle": "Move Anything, Anywhere, Anytime"
+ },
+ 
+ "sectionOne" :{
+   "sectionOneTitle" : "Tailored Logistics, Built Around You.",
+   "sectionOneParagraph" : "Your business is unique, and we are dedicated to filling every gap in your supply chain. Whatever logistics requirements you have or goals you want to achieve, we make it happen. We customize our fleet and operations to fit your specific vision and move your business forward."
+  
+  },
+ 
+  "ourServices" :{
+    "ourServices" : "OUR SERVICES",
+    "shipping" : {
+      "shipping" : "SHIPPING",
+      "titleOne" : "Same-day Delivery",
+      "paragraphOne" : "Speed that boosts your customer satisfaction and loyalty.",
+
+      "titleSecond" : "Real-time Status Tracking",
+      "paragraphSecond" : "Monitor every stage of your shipment's journey through our live system.",
+
+      "titleThird" : "Same-day Cash Remittance",
+      "paragraphThird" : "Collect and receive your Cash on Delivery payments within hours.",
+
+      "titleFourth" : "Expert Handling & Safety",
+      "paragraphFourth" : "Ultimate protection and care for your valuable products."
+      
+    },
+     "freight" : {
+      "freight" : "TRANSPORTATION & FREIGHT",
+   
+      "titleOne" : "24/7 Fleet Availability",
+      "paragraphOne" : "Our trucks are on the road round-the-clock, ensuring your goods move exactly when needed.",
+
+  
+      "titleSecond" : "Complete Domestic Coverage & Expending Your Regional Reach",
+      "paragraphSecond" : "Empowering all of Egypt, GCC countries, Libya, and Sudan.",
+
+  
+      "titleThird" : "Smart Fleet Management",
+      "paragraphThird" : "Real-time GPS tracking of every vehicle for instant updates and total visibility.",
+
+   
+      "titleFourth" : "Versatile & Adaptable Fleet",
+      "paragraphFourth" : "From small vans for agile city deliveries to heavy-duty trucks for large cargo, we match the right vehicle to your shipment size.",
+
+
+      "titleFifth" : "Elite Driver Operatives",
+      "paragraphFifth" : "Our highly trained and reliable drivers ensure secure, on-time deliveries with absolute professionalism."
+      
+    }
+    
+
+
+  },
+  
+    "ourTrust" : {
+      "ourTrust" : "PROVEN EXCELLENCE, SCALE YOU CAN TRUST.",
+      "titleOne" : "Truck Drivers ",
+      "titleTwo" : "Completed Trips ",
+      "titleThree" : "Completed Shipments "
+    },
+
+    "ourLeaders" : "TRUSTED BY INDUSTRY LEADERS",
+    "exploreOurFleet" :{
+      "exploreOurFleet" : "EXPLORE OUR FLEET",
+       
+  "titleOne": "Trella Closed",
+  "paragraphOne": "Mega-capacity secure box for large-scale industrial distribution",
+
+  "titleTwo": "Trella Flatbed",
+  "paragraphTwo": "Heavy-duty flatbed designed for moving oversized and massive cargo",
+
+  "titleThree": "Trella Refrigerated",
+  "paragraphThree": "Heavy-duty cooling trailer for chilled and frozen shipments",
+
+  "titleFour": "Jumbo 8000 Closed",
+  "paragraphFour": "Extra-large secure box for maximum-volume commercial distribution",
+
+  "titleFive": "Jumbo 8000 Open",
+  "paragraphFive": "Max-capacity flatbed for your largest and widest cargo transport",
+
+  "titleSix": "Jumbo 8000 Refrigerated",
+  "paragraphSix": "Industrial-grade cooling box for large-scale chilled and frozen logistics",
+
+  "titleSeven": "Jumbo 7000 Closed",
+  "paragraphSeven": "Large-scale secure box for high-volume goods distribution",
+
+  "titleEight": "Jumbo 7000 Open",
+  "paragraphEight": "High-capacity flatbed for moving large and bulky cargo loads",
+
+  "titleNine": "Jumbo 7000 Refrigerated",
+  "paragraphNine": "Advanced high-volume cooling box for chilled and frozen logistics",
+
+  "titleTen": "TFR Closed",
+  "paragraphTen": "Secure medium-size box for protected and organized goods transport",
+
+  "titleEleven": "TFR Open",
+  "paragraphEleven": "Reliable medium-size pickup for stable and efficient cargo hauling",
+
+  "titleTwelve": "TFR Refrigerated",
+  "paragraphTwelve": "Thermal-insulated box for dependable chilled and frozen deliveries",
+
+  "titleThirteen": "Suzuki Closed",
+  "paragraphThirteen": "Enhanced-volume cargo box for secured urban distribution",
+
+  "titleFourteen": "Suzuki Open",
+  "paragraphFourteen": "Versatile small-scale pickup for efficient citywide transport",
+
+  "titleFifteen": "Suzuki Refrigerated",
+  "paragraphFifteen": "Temperature-controlled box for professional local cold chains",
+
+  "titleSixteen": "Suzuki Van",
+  "paragraphSixteen": "Compact enclosed transport for lightweight urban parcels",
+
+  "titleSeventeen": "Tricycle Closed",
+  "paragraphSeventeen": "Weatherproof, locked cargo box for protected small goods transport",
+
+  "titleEighteen": "Tricycle Open",
+  "paragraphEighteen": "Rapid, low-volume urban cargo transport",
+
+  "titleNineteen": "Tricycle Refrigerated",
+  "paragraphNineteen": "Rapid chilled and frozen delivery within a designated zone"
+},
+
+
+ "joinUs" :{
+  "joinUs" : "Join Us",
+  "title" : "STREAMLINE YOUR LOGISTICS",
+  "subTitle" :"Your integrated partner for smart logistics. We combine advanced fleet management with tailored warehousing and delivery solutions to ensure your goods move faster and smarter."
+  
+ },
+
+ "getQuote" : "Get Quote",
+ 
+ "aboutUs" : {
+  "about" : "ABOUT",
+  "us" :"US",
+  "text" :"VROUTE integrates every stage of your supply chain. From secure warehousing and smart fulfillment to rapid last-mile delivery and heavy-duty freight , we provide a unified logistics engine to drive your business growth. Our services go beyond transport; we handle high-stakes money collection with next-day remittance, ensuring your cash flow is as fast as your shipments. With real-time GPS tracking, 24/7 fleet availability, and expert handling protocols, we guarantee maximum safety for your goods and total transparency for your business. VROUTE is the partner you can trust to move anything, anywhere, anytime.",
+  "smallText" : "Let’s Move Your Business Forward"
+ },
+
+
+ "getDemo" : {
+  "title" : "REQUEST PRICING OR A DEMO",
+  "welcome" : "Welcome!",
+  "text" : "Your journey starts with a simple quote. Let's get started!"
+ 
+ },
+ "rightsText" : "VROUTE @ 2023. All rights reserved."
+
+   
+  
+ 
+ 
+ 
+}

@@ -1,0 +1,379 @@
+@import "tailwindcss";
+
+html[lang="en"] body {
+  font-family: var(--font-english), sans-serif;
+}
+
+/* 1. Hero Section */
+body {
+  background-image: url("../assets/Background.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.hero-card {
+  position: relative;
+  z-index: 1;
+  color: #f7f5f5;
+  margin-bottom: 40px;
+  padding-bottom: 60px;
+  overflow: hidden;
+}
+
+/* ديسكتوب: 60px / 24px، وبيصغروا تدريجياً مع الشاشة */
+.hero-card .hero-content {
+  /* margin-left: 60px; */
+    margin-inline-start: 0;
+
+}
+
+.hero-card .hero-title {
+  font-size: clamp(32px, 5vw, 54px) !important;
+  line-height: 1.15;
+  /* max-width: 50%; */
+
+}
+
+.hero-card .badge-title {
+  font-size: clamp(20px, 2vw, 24px) !important;
+
+}
+
+/* ديسكتوب: زي ما هو */
+.hero-card .card-img {
+  width: 100%;
+  height: 667px;
+  object-fit: cover;
+  object-position: right center;
+  display: block;
+}
+
+/* لابتوب صغير */
+@media (max-width: 1024px) {
+  .hero-card .card-img {
+    height: 450px;
+  }
+}
+
+/* تابلت */
+@media (max-width: 768px) {
+  .hero-card {
+    margin-bottom: 24px;
+    padding-bottom: 32px;
+  }
+
+  .hero-card .card-img {
+    height: 380px;
+  }
+}
+
+/* موبايل */
+@media (max-width: 480px) {
+  .hero-card {
+    margin-bottom: 16px;
+    padding-bottom: 20px;
+  }
+
+  .hero-card .card-img {
+    height: 300px;
+    object-position: 70% center;
+    /* عشان الشاحنة تفضل ظاهرة */
+  }
+}
+
+
+
+
+
+
+
+
+/* 2. Tailored Logistics Section */
+
+.tailored-section {
+  z-index: 10;
+  margin: 40px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  width: 100%;
+  max-width: 1440px;
+  box-sizing: border-box;
+}
+
+/* wrapper الفرشاة + العنوان */
+.tailored-section .second-brush-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1292px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tailored-section .second-part-brush {
+  width: 100%;
+  max-width: 996px;
+  height: auto;
+  display: block;
+}
+
+/* العنوان فوق الفرشاة بالظبط في النص */
+.tailored-section .brush-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #f7f5f5;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* الفقرة تحت */
+.tailored-section .second-part-paragraph {
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.tailored-section .brush-sub-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+  color: #f7f5f5;
+  opacity: 0.9;
+}
+
+/* موبايل وتابلت */
+@media (max-width: 1024px) {
+  .tailored-section .brush-title {
+    font-size: 28px;
+  }
+
+  .tailored-section .brush-sub-title {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .tailored-section .second-part-brush {
+    min-width: 320px;
+  }
+
+  .tailored-section .brush-title {
+    font-size: 18px;
+    white-space: normal;
+    width: 80%;
+  }
+
+  .tailored-section .brush-sub-title {
+    font-size: 14px;
+  }
+}
+
+/* 3. Image and overlapping boxes */
+
+.overlap-image-wrapper {
+  position: relative;
+  z-index: 20;
+}
+
+.overlap-image-wrapper img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  display: block;
+}
+
+/* 4. Services Section */
+
+.services-section {
+  text-align: center;
+  position: relative;
+  padding-top: 40px;
+  margin-top: 50px;
+}
+
+/* Brush image and title */
+
+.brush-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brush-wrapper .brush-img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+}
+
+.brush-wrapper .brush-text {
+  position: absolute;
+  color: #F7F5F5;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 0;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.ware-house img {
+  width: 100%;
+  height: auto;
+  margin: 60px 0;
+  padding: 0 20px;
+}
+
+.our-fleet-home-title {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 20px;
+  color: #F7F5F5;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.our-fleet-home-title h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.our-fleet-home-title svg {
+  font-size: 22px;
+  color: #F7F5F5;
+  transition: transform 0.3s ease;
+}
+
+.our-fleet-home-title:hover svg {
+  transform: translateX(5px);
+}
+
+/* ===== Join Us ===== */
+.join-us {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2576 / 1381;
+  /* نفس نسبة التصميم */
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.join-us-bg {
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+/* الكارت الشفاف اللي في النص */
+.join-us .content {
+  position: absolute;
+  top: 13%;
+  bottom: 15%;
+  left: 12.7%;
+  right: 12.7%;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(16px, 3.5vw, 56px) clamp(16px, 3vw, 48px);
+
+  background: rgba(45, 62, 120, 0.55);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(10, 20, 60, 0.25);
+  text-align: center;
+  color: #F7F5F5;
+}
+
+/* العنوان (pill أحمر) */
+.join-us .content h3 {
+  margin: 0;
+  padding: 0.3em 1.6em;
+  font-size: clamp(14px, 2.2vw, 34px);
+  font-weight: 500;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: #F7F5F5;
+  background: linear-gradient(90deg, #9b2a42 0%, #b04656 100%);
+  border-radius: 999px;
+}
+
+/* الوصف */
+.join-us .content p {
+  margin: 0;
+  max-width: 72%;
+  font-size: clamp(12px, 1.6vw, 24px);
+  font-weight: 300;
+  line-height: 1.65;
+  color: #F7F5F5;
+}
+
+
+
+/* ===== Tablet ===== */
+@media (max-width: 1023px) {
+  .join-us .content {
+    left: 8%;
+    right: 8%;
+  }
+
+  .join-us .content p {
+    max-width: 85%;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 639px) {
+  .join-us {
+    aspect-ratio: auto;
+    min-height: 460px;
+    border-radius: 8px;
+  }
+
+  .join-us .content {
+    top: 24px;
+    bottom: 24px;
+    left: 16px;
+    right: 16px;
+    gap: 20px;
+  }
+
+  .join-us .content h3 {
+    font-size: 16px;
+    padding: 0.5em 1.2em;
+  }
+
+  .join-us .content p {
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .join-us-btn {
+    width: 100%;
+    max-width: 260px;
+    font-size: 15px;
+  }
+}

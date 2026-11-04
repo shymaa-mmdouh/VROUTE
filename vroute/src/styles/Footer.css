@@ -1,0 +1,185 @@
+
+.footer {
+  --brand: #A9BADC;
+  --brand-hover: #7f93cf;
+  --line: #c9cde8;
+  margin-top:40px;
+
+  width: 100%;
+  padding: 40px 0;
+  color: var(--brand);
+  font-family: var(--font-jost), ui-sans-serif, system-ui, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ===== Row 1: links + social ===== */
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 40px;
+}
+
+.links a {
+  font-size: 17px;
+  font-weight: 500;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--brand);
+  transition: color 0.2s;
+}
+
+.links a:hover {
+  color: var(--brand-hover);
+}
+
+.social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  color: var(--brand);
+  transition: color 0.2s;
+}
+
+.socialLink:hover {
+  color: var(--brand-hover);
+}
+
+/* ===== Divider ===== */
+.divider {
+  margin: 40px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+/* ===== Row 2: contact ===== */
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.contactItem p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.icon {
+  flex-shrink: 0;
+  font-size: 22px;
+  color: var(--brand);
+}
+
+/* ===== Copyright ===== */
+.copyright {
+  margin: 40px 0 0;
+  text-align: center;
+  font-size: 17px;
+  font-weight: 300;
+  color: var(--brand);
+}
+
+/* ===== Tablet ===== */
+@media (min-width: 640px) {
+  .links {
+    gap: 12px 28px;
+  }
+
+  .contact {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 30px;
+  }
+}
+
+/* ===== Desktop ===== */
+@media (min-width: 1024px) {
+  .top,
+  .contact {
+    flex-direction: row;
+  }
+
+  .contact {
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 20px;
+  }
+}
+
+/* ===== Small Mobile ===== */
+@media (max-width: 480px) {
+  .footer {
+    padding: 30px 0;
+  }
+
+  .links {
+    gap: 12px 20px;
+  }
+
+  .links a {
+    font-size: 14px;
+  }
+
+  .divider {
+    margin: 28px 0;
+  }
+
+  .contact {
+    gap: 18px;
+    font-size: 14px;
+    align-items: flex-start;
+  }
+
+  .contactItem {
+    justify-content: flex-start;
+    text-align: start;
+  }
+
+  .icon {
+    font-size: 20px;
+  }
+
+  .copyright {
+    margin-top: 28px;
+    font-size: 13px;
+  }
+}

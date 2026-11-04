@@ -1,0 +1,114 @@
+/* Shared styles for Shipping and Freight */
+
+.shipping-section {
+  padding-block: 40px;
+}
+
+/* Horizontal slider */
+.cards-slider {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: auto;
+  padding-bottom: 15px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cards-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* Individual card */
+.custom-card-item {
+  flex: 0 0 320px;
+  width: 320px;
+  height: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.card-img-wrapper {
+  width: 100%;
+  height: 280px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card content */
+.card-content {
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+  color: #F7F5F5;
+  overflow-wrap: anywhere;
+}
+
+.card-content h6 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 8px;
+} 
+
+ .card-content p {
+  font-size: 16px;
+  opacity: 0.8;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Navigation arrows */
+.scroll-btn {
+  background: transparent;
+  border: none;
+  color: #F7F5F5;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.scroll-btn:hover {
+  transform: scale(1.2);
+  color: #0088ff;
+}
+
+/* Responsive (لازم يفضل في الآخر) */
+@media (max-width: 600px) {
+  .cards-slider {
+    gap: 14px;
+  }
+
+  .custom-card-item {
+    flex-basis: min(78vw, 280px);
+    width: min(78vw, 280px);
+  }
+
+   /* .card-content h6 {
+    font-size: 20px !important;
+    font-weight: 700;
+     color: red !important;
+  } 
+
+  .card-content p {
+    font-size: 12px !important;
+  } */
+}

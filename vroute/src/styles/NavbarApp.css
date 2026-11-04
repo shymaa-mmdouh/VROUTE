@@ -1,0 +1,91 @@
+
+.app-navbar {
+  width: 100%;
+  padding: 18px 0;
+  position: fixed;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.brand-logo img {
+  display: block;
+  width: 88px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.app-nav {
+  gap: 24px;
+}
+
+.app-navbar .nav-text {
+  color: #A9BADC;
+  font-family: "Jost", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  padding: 10px 0;
+  transition: color 0.3s ease;
+}
+
+.app-navbar .nav-text:hover,
+.app-navbar .nav-text.active {
+  color: #7f93cf;
+}
+
+.app-navbar .whatsapp-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #A9BADC;
+  font-size: 24px;
+  padding: 10px;
+  transition: color 0.3s ease;
+}
+
+.app-navbar .whatsapp-link:hover {
+  color: #7f93cf;
+}
+
+.app-navbar .navbar-toggler {
+  border: 1px solid #A9BADC;
+  box-shadow: none;
+}
+
+.app-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 0.15rem rgba(169, 186, 220, 0.3);
+    box-shadow: none;
+}
+
+@media (max-width: 991.98px) {
+  .app-navbar .navbar-collapse {
+    padding: 16px 0;
+  }
+
+  .app-nav {
+    gap: 8px;
+    align-items: flex-start !important;
+  }
+
+  .app-navbar .nav-text {
+    padding: 8px 0;
+  }
+}
+
+.app-navbar .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+.nav-text .nav-link {
+   color: #A9BADC !important;
+  font-family: "Jost", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  padding: 10px 0;
+  transition: color 0.3s ease;
+}

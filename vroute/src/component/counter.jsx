@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export default function Counter({ target, duration = 500 }) {
+export default function Counter({ target, duration = 500,className="" }) {
   const [count, setCount] = useState(1);
   const ref = useRef(null);
   const hasStarted = useRef(false);
@@ -48,5 +48,5 @@ export default function Counter({ target, duration = 500 }) {
     };
   }, [target, duration]);
 
-  return <span ref={ref}>{count.toLocaleString("en-US")}+</span>;
+  return <span ref={ref} className={className}>{count.toLocaleString("en-US")}+</span>;
 }

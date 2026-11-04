@@ -11,7 +11,7 @@ import "@/styles/YouCanTrust.css";
 import Counter from "./counter";
 
 export default function YouCanTrust() {
-  const { t } = useTranslation();
+  const { t ,i18n  } = useTranslation();
 
   const ourTrusts = [
     {
@@ -56,7 +56,9 @@ export default function YouCanTrust() {
                 </div>
 
                 <div>
-                  <Counter target={trust.target} duration={400}/>
+                  <Counter  target={trust.target} duration={400} className="counter"  
+                   key={i18n.language}
+/>
                   <h5 className="trust-card-title">
                   {t(trust.title)}
                 </h5>

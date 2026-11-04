@@ -96,11 +96,11 @@ export default function Quotation() {
 
                 className="form-input"
               >
-                <option value="" className="select-item">Select Shipment Type</option>
-                <option value="small">Small Shipment</option>
-                <option value="large">Large Shipment</option>
-                <option value="freight">Freight</option>
-                <option value="refrigerated">Refrigerated Goods</option>
+                <option value="" className="select-item">Select Service Type</option>
+                <option value="small">Small Shipments</option>
+                <option value="large">⁠Large Shipments</option>
+                <option value="freight">⁠Full Truckload (Dry) </option>
+                <option value="refrigerated">⁠Full Truckload (Refrigerated)</option>
               </select>
 
               <textarea

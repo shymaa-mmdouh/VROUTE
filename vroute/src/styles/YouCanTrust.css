@@ -7,6 +7,11 @@
   padding: 40px 0;
 }
 
+.counter{
+  font-size: 24px;
+font-weight: 700;
+}
+
 .trust-heading {
   text-align: center;
 }
@@ -61,8 +66,8 @@
 
 /* Card Title */
 .trust-card-title {
-  color: #ffffff;
-  font-size: 20px;
+  color: #F7F5F5;
+  font-size: 16px;
   font-weight: 500;
   line-height: 1.4;
   max-width: 217px;

@@ -85,7 +85,7 @@ export default function Footer() {
             <p>Email: info@vroute.co</p>
           </div>
 
-          <div className="contactItem">
+          <div  dir="ltr" className="contactItem">
             <BsFillTelephoneFill className="icon" style={{ fontSize: 20 }} />
             <p>+20 111 3203444</p>
           </div>

@@ -38,8 +38,20 @@ body {
 }
 
 .hero-card .badge-title {
-  font-size: clamp(20px, 2vw, 24px) !important;
+  display: inline-block;
+  border-radius: 36px;
+  background-color: #bf1022ae;
+  padding:0 10px;
+  font-weight: 600;
+  font-size: clamp(20px, 2vw, 24px);
 
+
+}
+
+@media (max-width: 640px) {
+  .hero-card .badge-title {
+    padding-inline: 12px;
+  }
 }
 
 /* ديسكتوب: زي ما هو */

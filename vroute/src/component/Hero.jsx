@@ -19,8 +19,8 @@ export default function Hero() {
         <Image
           src={heroSec}
           alt="Hero section"
-  loading="eager"
-  fetchPriority="high"
+          loading="eager"
+          fetchPriority="high"
           className={`card-img block w-full object-cover ${isArabic ? "scale-x-[-1]" : ""
             }`}
         />
@@ -36,21 +36,21 @@ export default function Hero() {
           <NavbarApp />
 
           <div
-  dir={isArabic ? "rtl" : "ltr"}
-  className="hero-content flex flex-1 flex-col items-start justify-center gap-2 px-4 text-start sm:gap-3 sm:px-8 lg:px-[5%]"
->
-  <h1 className="hero-title max-w-[300px] font-extrabold uppercase tracking-wide sm:max-w-[420px] md:max-w-[560px] lg:max-w-[700px]">
-    {t("heroSection.heroTitle")}
-  </h1>
+            dir={isArabic ? "rtl" : "ltr"}
+            className="hero-content flex flex-1 flex-col items-start justify-center gap-2 px-4 text-start sm:gap-3 sm:px-8 lg:px-[5%]"
+          >
+            <h1 className="hero-title max-w-[300px] font-extrabold uppercase tracking-wide sm:max-w-[420px] md:max-w-[560px] lg:max-w-[700px]">
+              {t("heroSection.heroTitle")}
+            </h1>
 
-  <h4 className="badge-title inline-block rounded-sm bg-[#a31621] px-2 py-1 font-semibold sm:px-3">
-    {t("heroSection.heroSubtitle")}
-  </h4>
+            <h4 className="badge-title ">
+              {t("heroSection.heroSubtitle")}
+            </h4>
 
-  <div className="mt-1 sm:mt-3">
-    <ButtonGetQoute />
-  </div>
-</div>
+            <div className="mt-1 sm:mt-3">
+              <ButtonGetQoute />
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -21,6 +21,8 @@ export default function Hero() {
           alt="Hero section"
           loading="eager"
           fetchPriority="high"
+            sizes="100vw"
+
           className={`card-img block w-full object-cover ${isArabic ? "scale-x-[-1]" : ""
             }`}
         />

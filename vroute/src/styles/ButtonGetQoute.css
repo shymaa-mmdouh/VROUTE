@@ -48,22 +48,24 @@
 .btn-glow-line::after {
   content: "";
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 50px;               /* ارتفاع الهالة: كبّره أو صغّره */
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(96, 165, 250, 0.132) 30%,
-    rgba(255, 255, 255, 0.185) 50%,
-    rgba(96, 165, 250, 0.1) 70%,
-    transparent 100%
+    bottom: 0;
+  left: 50%;
+  width: 60%;
+  height: 80px;
+  background: radial-gradient(
+    ellipse at 50% 100%,
+    rgba(255, 255, 255, 0.166) 0%,
+    rgba(96, 165, 250, 0.148) 35%,
+    transparent 70%
   );
-  background-size: 60% 100%;  /* عرض الضوء: كبّره عشان يبقى أوسع */
-  background-repeat: no-repeat;
-  filter: blur(14px);         /* تنعيم أكتر = هالة أكبر */
-  animation: glow-scroll 0.8s linear infinite;
+  transform: translateX(-50%);
+  will-change: transform;
+  animation: glow-slide 2.2s linear infinite;
+}
+
+@keyframes glow-slide {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(170%); }
 }
 
 @keyframes glow-scroll {

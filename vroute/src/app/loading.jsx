@@ -1,10 +1,10 @@
 export default function Loading() {
   return (
-    <div className="fixed inset-0 z-[9999] flex min-h-screen items-center justify-center bg-slate-50/90 backdrop-blur-md">
+    <div className="fixed inset-0 z-[9999] flex min-h-screen items-center justify-center bg-slate-50">
       <div className="relative flex flex-col items-center justify-center p-8">
         
         {/* Glow backdrop effect */}
-        <div className="absolute -z-10 h-40 w-40 rounded-full bg-[#BF1021]/10 blur-2xl animate-pulse" />
+        <div className="absolute -z-10 h-40 w-40 rounded-full bg-[#BF1021]/10 " />
 
         <div className="flex flex-col items-center gap-6 text-center">
           
@@ -29,10 +29,10 @@ export default function Loading() {
 
           {/* Bilingual Loading Text */}
           <div className="flex flex-col items-center gap-1">
-            <p className="animate-pulse text-xs font-semibold tracking-[0.25em] text-[#1C325F] uppercase">
+            <p className=" text-xs font-semibold tracking-[0.25em] text-[#1C325F] uppercase">
               Loading...
             </p>
-            <p className="animate-pulse text-xs font-medium text-slate-500 dir-rtl">
+            <p className=" text-xs font-medium text-slate-500 dir-rtl">
               جاري التحميل...
             </p>
           </div>

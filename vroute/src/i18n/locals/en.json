@@ -153,7 +153,8 @@
 
 
  "getDemo" : {
-  "title" : "REQUEST PRICING OR A DEMO",
+  "title" : "GET YOUR FREIGHT & DELIVERY RATES",
+  "subTitle" :"Whether it's fixed-rate package delivery or custom truck transport, submit your details and our team will get back to you with the best price.",
   "welcome" : "Welcome!",
   "text" : "Your journey starts with a simple quote. Let's get started!"
  

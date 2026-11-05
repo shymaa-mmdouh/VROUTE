@@ -53,8 +53,9 @@ export default function Quotation() {
       </header>
 
       <main className="container mx-auto ">
-        <div className="demo-title">
-          <h1>{t("getDemo.title")}</h1>
+        <div className="title">
+          <h1 className="demo-title">{t("getDemo.title")}</h1>
+          {/* <p>{t("getDemo.subTitle")}</p> */}
         </div>
 
         <div className="get-demo-form">
@@ -70,7 +71,7 @@ export default function Quotation() {
             {/* الكلام الذي تريدين وضعه فوق الصورة */}
             <div className="img-text">
               <h3>{t("getDemo.welcome")}</h3>
-              <p>{t("getDemo.text")}</p>
+              <p>{t("getDemo.subTitle")}</p>
             </div>
           </div>
 

@@ -77,7 +77,7 @@ export default function Footer() {
         <div className="contact">
           <div className="contactItem">
             <IoMdHome className="icon" />
-            <p>6 Abd El-Rahman El-Sharkawy St, El-Mohandessin, Giza, Egypt</p>
+            <p>1 Ibrahim El-Baathy St., Mohandessin, Giza, Egypt</p>
           </div>
 
           <div className="contactItem">

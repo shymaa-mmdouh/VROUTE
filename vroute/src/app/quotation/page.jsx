@@ -31,13 +31,13 @@ export default function Quotation() {
     e.preventDefault();
     try {
       await dispatch(register(form)).unwrap();
-          toast.success("Thank you! We'll contact you soon.");
+      toast.success("Thank you! We'll contact you soon.");
 
       setForm(emptyForm);
     } catch (err) {
-        toast.error("Something went wrong. Please try again.");
+      toast.error("Something went wrong. Please try again.");
 
-     }
+    }
   }
 
 
@@ -65,6 +65,7 @@ export default function Quotation() {
               alt="Get Demo"
               width={500}
               height={400}
+              sizes="(max-width: 900px) 100vw, 50vw"
               quality={75}
               className="demo-img"
             />
@@ -77,44 +78,44 @@ export default function Quotation() {
 
           <div className="form">
             <form onSubmit={handelSubmit} >
-             <div className="top-part">
-               <input type="text" name="name" placeholder={t("name")} className="form-input"
-                value={form.name} onChange={handelChange} required />
+              <div className="top-part">
+                <input type="text" name="name" placeholder={t("name")} className="form-input"
+                  value={form.name} onChange={handelChange} required />
 
-              <input type="email" name="email" placeholder="ex@mail.co" className="form-input"
-                value={form.email} onChange={handelChange} required
-              />
-
-
-              <input type="text" name="phone" placeholder={t("phone")} className="form-input"
-                value={form.phone} onChange={handelChange} required />
+                <input type="email" name="email" placeholder="ex@mail.co" className="form-input"
+                  value={form.email} onChange={handelChange} required
+                />
 
 
-              <select name="shipment"
-                value={form.shipment}
-                onChange={handelChange}
-                required
+                <input type="text" name="phone" placeholder={t("phone")} className="form-input"
+                  value={form.phone} onChange={handelChange} required />
 
-                className="form-input"
-              >
-                <option value="" className="select-item">{t("selectService")}</option>
-                <option value="small">{t("smallShipp")}</option>
-                <option value="large">{t("largShipp")}</option>
-                <option value="freight">{t("truckDry")}</option>
-                <option value="refrigerated">{t("truckRefrigerated")}</option>
-              </select>
 
-              <textarea
-                rows="4"
-                name="details"
-                placeholder={t("details")}
-                className=" form-input"
-                onChange={handelChange}
-                required
+                <select name="shipment"
+                  value={form.shipment}
+                  onChange={handelChange}
+                  required
 
-                value={form.details}
-              />
-             </div>
+                  className="form-input"
+                >
+                  <option value="" className="select-item">{t("selectService")}</option>
+                  <option value="small">{t("smallShipp")}</option>
+                  <option value="large">{t("largShipp")}</option>
+                  <option value="freight">{t("truckDry")}</option>
+                  <option value="refrigerated">{t("truckRefrigerated")}</option>
+                </select>
+
+                <textarea
+                  rows="4"
+                  name="details"
+                  placeholder={t("details")}
+                  className=" form-input"
+                  onChange={handelChange}
+                  required
+
+                  value={form.details}
+                />
+              </div>
 
               <button type="submit" disabled={loading} className="submit-btn">
                 {loading ? t("sending") : t("submit")}

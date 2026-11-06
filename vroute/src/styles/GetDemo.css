@@ -1,5 +1,6 @@
 .aDemo {
   background-color: rgba(0, 0, 0, 0.199);
+  overflow-x: hidden;
 }
 
 .demo-title {
@@ -149,12 +150,41 @@
 @media (max-width: 900px) {
   .aDemo .get-demo-form {
     flex-direction: column;
-    gap: 24px;
+    align-items: stretch;   /* بدل start، عشان ياخد العرض كله */
+    gap: 0;                 /* شيل المسافة بين الصورة والفورم */
+  }
+
+  .aDemo .right-sec,
+  .aDemo .form {
+    flex: none;
+    width: 100%;
   }
 
   .aDemo .demo-img {
     min-height: 300px;
   }
+
+  .aDemo .form {
+    justify-content: flex-start;
+    padding: 32px 16px;     /* بدل 80px */
+  }
+
+  .aDemo .form form {
+    gap: 20px;              /* بدل 80px */
+  }
+
+  .aDemo .get-demo-form .top-part {
+    gap: 20px;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .aDemo .submit-btn {
+    min-width: 0;           /* ده اللي بيعمل السكرول الأفقي */
+    width: 100%;
+    margin-left: 0;
+  }
+
 }
 /* Arabic Layout */
 html[lang="ar"] .aDemo .get-demo-form {

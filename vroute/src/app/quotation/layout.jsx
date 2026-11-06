@@ -4,7 +4,7 @@ export const metadata = {
 
 export default function QuotationLayout({children}) {
   return (
-     <div>
+     <div  className="pt-[76px]">
      
         {children}
      

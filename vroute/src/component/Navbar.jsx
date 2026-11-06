@@ -46,6 +46,8 @@ export default function NavbarApp() {
     return (
         <nav
             aria-label="Main"
+                className={`fixed inset-x-0 top-0 z-[1000] ${isOpen ? "bg-[#0b1a3d]" : "bg-transparent"} lg:bg-transparent`}
+
            
         >
             <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between px-4 py-3 sm:px-6 lg:flex-nowrap lg:px-8">
@@ -85,9 +87,8 @@ export default function NavbarApp() {
                 {/* Navigation */}
                 <div
                     id="main-navbar"
-                    className={`${isOpen ? "flex" : "hidden"
-                        } mt-3 w-full flex-col gap-1 border-t border-white/10 pt-3 lg:mt-0 lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-1 lg:border-0 lg:pt-0`}
-                >
+                        className={`${isOpen ? "flex" : "hidden"} absolute inset-x-0 top-full max-h-[calc(100dvh-76px)] overflow-y-auto bg-[#0b1a3d] px-4 pb-6 pt-3 w-full flex-col gap-1 border-t border-white/10 lg:static lg:mt-0 lg:flex lg:w-auto lg:max-h-none lg:flex-row lg:items-center lg:gap-1 lg:overflow-visible lg:border-0 lg:bg-transparent lg:p-0`}
+                       >
 
                     {/* Home */}
                     <Link

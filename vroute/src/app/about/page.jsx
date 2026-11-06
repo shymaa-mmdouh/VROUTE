@@ -25,7 +25,7 @@ export default function About() {
           <h1 className="about-text">{t("aboutUs.about")}</h1>
           <div className="use-part">
             <h2 className="about-us">{t("aboutUs.us")}</h2>
-            <Image src={arrow} alt="error" className="img"/>
+<Image src={arrow} alt="error" className="img rtl:rotate-180 transition-transform duration-300" />
           </div> 
         </div>
 

@@ -6,7 +6,7 @@ import "@/styles/OurFleet.css";
 export default function OurFleet() {
   return (
     <div >
-      <NavbarApp/>
+      <NavbarApp />
      <OurFleetCard limit={19}/>
     </div>
   )

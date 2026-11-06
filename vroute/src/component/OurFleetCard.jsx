@@ -40,7 +40,7 @@ export default function OurFleetCard({ limit = 3 }) {
   const displayedVans = vans.slice(0, limit);
 
   return (
-    <section className="our-fleet-section" dir={isArabic ? "rtl" : "ltr"}>
+    <section className="our-fleet-section " dir={isArabic ? "rtl" : "ltr"}>
       <div className="container">
 
         <div className="our-fleet-header">

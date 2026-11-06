@@ -1,7 +1,11 @@
 .aDemo {
   background-color: rgba(0, 0, 0, 0.199);
   overflow-x: hidden;
+  height: auto;
+    margin: 0 !important;
+  padding: 0 !important;
 }
+
 
 .demo-title {
   margin: 40px 0;

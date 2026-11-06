@@ -15,7 +15,7 @@ export default function Home() {
   
   return (
     <div>
-      <main>
+      <main >
         <section>
           {/* Hero Section */}
           <Hero/>

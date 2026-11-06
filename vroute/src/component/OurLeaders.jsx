@@ -28,7 +28,7 @@ export default function OurLeaders() {
               alt={`Partner ${logo.id}`}
               width={200}
               height={120}
-              className="h-full w-full object-contain"
+              className="object-contain"
             />
           </div>
         ))}

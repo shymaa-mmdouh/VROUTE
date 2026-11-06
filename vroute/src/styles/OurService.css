@@ -1,7 +1,8 @@
 /* Shared styles for Shipping and Freight */
 
 .shipping-section {
-  padding-block: 40px;
+  padding-block: 20px;
+  margin-bottom: 0;
 }
 
 /* Horizontal slider */
@@ -13,14 +14,25 @@
   overflow-x: auto;
   overflow-y: hidden;
   scroll-behavior: auto;
-  padding-bottom: 15px;
+
   scrollbar-width: none;
   -ms-overflow-style: none;
   -webkit-overflow-scrolling: touch;
 }
 
+.our-services{
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
 .cards-slider::-webkit-scrollbar {
   display: none;
+}
+
+.title h3{
+  font-size: clamp(20px, 3vw, 32px);
+
 }
 
 /* Individual card */
@@ -60,14 +72,16 @@
 }
 
 .card-content h6 {
-  font-size: 20px;
+    font-size: clamp(16px, 3vw, 22px);
+
   font-weight: 500;
   line-height: 1.35;
   margin-bottom: 8px;
 } 
 
  .card-content p {
-  font-size: 16px;
+    font-size: clamp(14px, 3vw, 16px);
+
   opacity: 0.8;
   line-height: 1.5;
   margin: 0;

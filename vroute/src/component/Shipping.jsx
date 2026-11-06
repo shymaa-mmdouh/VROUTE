@@ -90,10 +90,10 @@ useEffect(() => {
 }, [isArabic]);
 
 return (
-  <section dir={isArabic ? "rtl" : "ltr"} className="shipping-section py-5">
+  <section dir={isArabic ? "rtl" : "ltr"} className="shipping-section ">
     <div className="mx-auto max-w-[1200px] px-4">
       {/* Header: بدون flex-row-reverse، الـ dir بيقلبه لوحده */}
-      <div className="mb-4 flex items-center gap-3 ps-2">
+      <div className="mb-4 flex items-center gap-3 ps-2 title">
         <button
           type="button"
           onClick={() => handleScroll("prev")}

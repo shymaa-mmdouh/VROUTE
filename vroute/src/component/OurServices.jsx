@@ -26,12 +26,12 @@ export default function OurServices() {
           className="brush-img"
         />
 
-        <h2 className="brush-text">
+        <h2 className="brush-text ">
           {t("ourServices.ourServices")}
         </h2>
       </div>
 
-      <div >
+      <div className="our-services">
         <Shipping/>
         <Freight/>
       </div>

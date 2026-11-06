@@ -76,6 +76,7 @@ export default function RootLayout({ children }) {
         <Providers>
           <I18nProvider>
             <ToastProvider />
+            
             <main>{children}</main>
           </I18nProvider>
         </Providers>

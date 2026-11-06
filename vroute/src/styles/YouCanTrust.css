@@ -1,14 +1,17 @@
 .trust-section {
   color: #F7F5F5;
+  background-color: transparent;
   width: 100%;
   max-width: 100%;
   overflow: hidden;
-  margin: 50px 0;
+  margin: 60px 0;
   padding: 40px 0;
 }
 
 .counter{
   font-size: 24px;
+    font-size: clamp(18px, 3vw, 24px);
+
 font-weight: 700;
 }
 
@@ -17,7 +20,9 @@ font-weight: 700;
 }
 
 .trust-heading h2 {
-  font-size: 40px;
+    font-size: clamp(22px, 3vw, 40px);
+    padding: 20px 0;
+
   font-weight: 700;
   margin-bottom: 20px;
   text-align: center;
@@ -67,7 +72,8 @@ font-weight: 700;
 /* Card Title */
 .trust-card-title {
   color: #F7F5F5;
-  font-size: 16px;
+    font-size: clamp(12px, 3vw, 16px);
+
   font-weight: 500;
   line-height: 1.4;
   max-width: 217px;

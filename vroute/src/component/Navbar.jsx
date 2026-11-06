@@ -46,9 +46,11 @@ export default function NavbarApp() {
     return (
         <nav
             aria-label="Main"
-                className={`fixed inset-x-0 top-0 z-[1000] ${isOpen ? "bg-[#0b1a3d]" : "bg-transparent"} lg:bg-transparent`}
+            className={`app-navbar sticky inset-x-0 top-0 z-[1000] ${
+  isOpen ? "bg-[#0b1a3d]" : "bg-transparent"
+} lg:bg-transparent`}
 
-           
+
         >
             <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between px-4 py-3 sm:px-6 lg:flex-nowrap lg:px-8">
 
@@ -87,16 +89,16 @@ export default function NavbarApp() {
                 {/* Navigation */}
                 <div
                     id="main-navbar"
-                        className={`${isOpen ? "flex" : "hidden"} absolute inset-x-0 top-full max-h-[calc(100dvh-76px)] overflow-y-auto bg-[#0b1a3d] px-4 pb-6 pt-3 w-full flex-col gap-1 border-t border-white/10 lg:static lg:mt-0 lg:flex lg:w-auto lg:max-h-none lg:flex-row lg:items-center lg:gap-1 lg:overflow-visible lg:border-0 lg:bg-transparent lg:p-0`}
-                       >
+                    className={`${isOpen ? "flex" : "hidden"} absolute inset-x-0 top-full max-h-[calc(100dvh-76px)] overflow-y-auto bg-[#0b1a3d] px-4 pb-6 pt-3 w-full flex-col gap-1 border-t border-white/10 lg:static lg:mt-0 lg:flex lg:w-auto lg:max-h-none lg:flex-row lg:items-center lg:gap-1 lg:overflow-visible lg:border-0 lg:bg-transparent lg:p-0`}
+                >
 
                     {/* Home */}
                     <Link
                         href="/"
                         aria-current={pathname === "/" ? "page" : undefined}
                         className={`relative block whitespace-nowrap rounded-lg px-3 py-3 text-sm font-medium transition-colors lg:py-2  ${pathname === "/"
-                                ? "bg-white/10 text-white"
-                                : "text-[#D6E0F5] hover:bg-white/10 hover:text-white"
+                            ? "bg-white/10 text-white"
+                            : "text-[#D6E0F5] hover:bg-white/10 hover:text-white"
                             }`}
                         onClick={() => setIsOpen(false)}
                     >
@@ -114,8 +116,8 @@ export default function NavbarApp() {
                         href="/about"
                         aria-current={pathname.startsWith("/about") ? "page" : undefined}
                         className={`relative block whitespace-nowrap rounded-lg px-3 py-3 text-sm font-medium transition-colors lg:py-2  ${pathname.startsWith("/about")
-                                ? "bg-white/10 text-white"
-                                : "text-[#D6E0F5] hover:bg-white/10 hover:text-white"
+                            ? "bg-white/10 text-white"
+                            : "text-[#D6E0F5] hover:bg-white/10 hover:text-white"
                             }`}
                         onClick={() => setIsOpen(false)}
                     >
@@ -133,8 +135,8 @@ export default function NavbarApp() {
                         href="/our-fleet"
                         aria-current={pathname.startsWith("/our-fleet") ? "page" : undefined}
                         className={`relative block whitespace-nowrap rounded-lg px-3 py-3 text-sm font-medium transition-colors lg:py-2  ${pathname.startsWith("/our-fleet")
-                                ? "bg-white/10 text-white"
-                                : "text-[#D6E0F5] hover:bg-white/10 hover:text-white"
+                            ? "bg-white/10 text-white"
+                            : "text-[#D6E0F5] hover:bg-white/10 hover:text-white"
                             }`}
                         onClick={() => setIsOpen(false)}
                     >
@@ -152,8 +154,8 @@ export default function NavbarApp() {
                         href="/quotation"
                         aria-current={pathname.startsWith("/quotation") ? "page" : undefined}
                         className={`relative block whitespace-nowrap rounded-lg px-3 py-3 text-sm font-medium transition-colors lg:py-2  ${pathname.startsWith("/quotation")
-                                ? "bg-white/10 text-white"
-                                : "text-[#D6E0F5] hover:bg-white/10 hover:text-white"
+                            ? "bg-white/10 text-white"
+                            : "text-[#D6E0F5] hover:bg-white/10 hover:text-white"
                             }`}
                         onClick={() => setIsOpen(false)}
                     >
